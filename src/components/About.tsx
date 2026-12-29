@@ -1,7 +1,7 @@
 import BlockTextReveal from "./ui/BlockTextReveal";
 
 const stats = [
-  { value: "9.11", label: "Diploma CGPA", sub: "through sem 5" },
+  { value: "9.08", label: "Diploma CGPA", sub: "through sem 5" },
   { value: "3+", label: "Shipped Projects", sub: "real users" },
   { value: "24h", label: "GNIT Hackathon Build", sub: "RAG-Based AI Project" },
   { value: "B.Tech", label: "Lateral Entry", sub: "ECET qualified" },
@@ -10,8 +10,8 @@ const stats = [
 const timeline = [
   { year: "2023", title: "Started CSE Diploma", detail: "Joined a 3-year polytechnic program. Fell deep into programming and never looked back.", latest: false },
   { year: "2024", title: "Built Vehicle Rental Manager", detail: "First full desktop app — Java, AWT, JDBC, real database. Felt like a proper engineer for the first time.", latest: false },
-  { year: "2025", title: "Industrial training internship", detail: "Spent a semester inside a startup working on live product code. Learned that messy codebases are the norm.", latest: false },
-  { year: "2026", title: "Hackathon & KaamConnect", detail: "Built DawaSetu Edge in 30 hours (offline Android + ML Kit OCR), then shipped KaamConnect — a full booking platform.", latest: true },
+  { year: "2025", title: "Industrial Training Internship", detail: "Spent my diploma 5th semester inside a startup working on live product code. Learned that messy codebases are the norm.", latest: false },
+  { year: "2026", title: "Hackathon & KaamConnect", detail: "Built DawaSetu Edge in 24 hours (offline Android + ML Kit OCR), then shipped KaamConnect — a full booking platform.", latest: true },
 ];
 
 
@@ -65,7 +65,7 @@ export default function About() {
           <div className="about__bio-col">
             <p>
               I finished my Diploma in Computer Science and Engineering with a{" "}
-              <strong>9.11 CGPA</strong> through the fifth semester, including a
+              <strong>9.08 CGPA</strong> through the fifth semester, including a
               stretch of industrial training inside a real startup during my final year.
               I'm now moving into a full B.Tech program through the ECET lateral-entry
               route — while interning on the side.
@@ -74,7 +74,7 @@ export default function About() {
               Most of what's in the projects section came out of wanting to{" "}
               <em>build the thing</em> rather than just study it — a local-services
               booking app, a vehicle rental manager for a small-business workflow,
-              and an offline-first Android app delivered in a 30-hour hackathon.
+              and an offline-first Android app delivered in a 24-hour hackathon.
             </p>
             <p>
               I'm drawn to problems that have real users at the end of them. The
@@ -107,7 +107,7 @@ export default function About() {
         {/* Bottom accent note */}
         <div className="about__bottom-note">
           <span aria-hidden="true">✦</span>
-          Diploma CSE · 9.11 CGPA · ECET qualified · Startup intern
+          Diploma CSE · 9.08 CGPA · ECET qualified · Startup intern
           <span aria-hidden="true">✦</span>
         </div>
 

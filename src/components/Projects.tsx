@@ -28,9 +28,9 @@ function ProjectArtwork({ slug }: { slug: string }) {
   );
   if (slug === "image-compressor") return (
     <div className="project-art project-art--compress" aria-hidden="true">
-      <div className="compress-title"><span>IMAGE TOOLKIT</span><b>Batch optimized ✦</b></div>
-      <div className="compress-flow"><div className="image-swatch image-swatch--before"><span>JPG</span></div><div className="compress-arrow">→</div><div className="image-swatch image-swatch--after"><span>WEBP</span></div></div>
-      <div className="compress-result"><span>4.8 MB <i>ORIGINAL</i></span><b>−82%</b><strong>860 KB <i>COMPRESSED</i></strong></div>
+      <div className="compress-title"><span>IMAGE TOOLKIT</span><b>Resize &amp; compress ✦</b></div>
+      <div className="compress-flow"><div className="image-swatch image-swatch--before"><span>JPG/PNG</span></div><div className="compress-arrow">→</div><div className="image-swatch image-swatch--after"><span>WEBP</span></div></div>
+      <div className="compress-result"><span>3.5 MB <i>ORIGINAL</i></span><b>−65%</b><strong>1.2 MB <i>COMPRESSED</i></strong></div>
     </div>
   );
   return (

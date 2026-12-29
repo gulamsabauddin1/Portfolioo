@@ -77,7 +77,7 @@ export default function Hero() {
             <img src={portrait} alt="Gulam Saba Uddin" fetchPriority="high" />
             <figcaption><span className="portrait-status" /> Open to internships &amp; collaborations</figcaption>
           </figure>
-          <div className="hero__sticker hero__sticker--cgpa"><strong>9.11</strong><span>Diploma CGPA</span></div>
+          <div className="hero__sticker hero__sticker--cgpa"><strong>9.08</strong><span>Diploma CGPA</span></div>
           <div className="hero__sticker hero__sticker--code" aria-hidden="true">&lt; build /&gt;</div>
         </div>
       </div>

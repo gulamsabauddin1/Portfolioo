@@ -284,11 +284,12 @@ function __OriginkitBase_RotatingText({
     <span
       style={{
         ...font,
-        display: "flex",
-        width: "100%",
+        display: "inline-flex",
+        width: "auto",
+        maxWidth: "100%",
         alignItems: "center",
         justifyContent,
-        flexWrap: "wrap",
+        flexWrap: "nowrap",
         gap,
         textAlign,
       }}
@@ -303,10 +304,12 @@ function __OriginkitBase_RotatingText({
         ref={badgeRef}
         style={{
           display: "inline-flex",
+          flexShrink: 0,
           alignItems: "center",
           justifyContent: "center",
           overflow: "hidden",
           verticalAlign: "bottom",
+          whiteSpace: "nowrap",
           backgroundColor: badgeBackground,
           color,
           borderRadius: badgeRadius,
@@ -339,7 +342,7 @@ function __OriginkitBase_RotatingText({
           aria-hidden="true"
           style={{
             display: "inline-flex",
-            flexWrap: splitBy === "lines" ? "nowrap" : "wrap",
+            flexWrap: "nowrap",
             flexDirection: splitBy === "lines" ? "column" : "row",
             whiteSpace: "nowrap",
             position: "relative",

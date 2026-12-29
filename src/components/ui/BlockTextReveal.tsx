@@ -216,6 +216,7 @@ export default function BlockTextReveal(props: Partial<Props>) {
     }
 
     const progressRef = useRef(isStatic ? 1 : 0)
+    const hasPlayedRef = useRef(isStatic)
 
     const words = useMemo(() => parseWords(text), [text])
 
@@ -530,11 +531,18 @@ export default function BlockTextReveal(props: Partial<Props>) {
         if (isStatic) return
         if (typeof window === "undefined") return
 
+        if (hasPlayedRef.current) {
+            setProgressRef.current(1)
+            return
+        }
+
         let raf = 0
         let armed = true
         setProgressRef.current(0)
 
         const play = () => {
+            if (hasPlayedRef.current) return
+            hasPlayedRef.current = true
             const duration = Math.max(1, durationRef.current())
             const t0 = performance.now()
             const tick = (now: number) => {
@@ -553,8 +561,10 @@ export default function BlockTextReveal(props: Partial<Props>) {
             const rect = el.getBoundingClientRect()
             const vh = window.innerHeight || 0
             const triggerY =
-                viewport === "top" ? 0 : viewport === "bottom" ? vh : vh / 2
-            if (rect.top <= triggerY) {
+                viewport === "top" ? vh * 0.15 : viewport === "bottom" ? vh : vh * 0.88
+            const atBottom =
+                window.scrollY + vh >= document.documentElement.scrollHeight - 40
+            if (rect.top <= triggerY || atBottom) {
                 armed = false
                 window.removeEventListener("scroll", check)
                 window.removeEventListener("resize", check)

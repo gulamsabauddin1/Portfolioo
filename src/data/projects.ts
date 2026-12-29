@@ -45,8 +45,9 @@ export const projects: Project[] = [
     slug: "image-compressor",
     title: "Image Compressor",
     year: "2025",
-    blurb: "Compresses and converts images between JPEG and PNG in batches.",
-    stack: ["Python", "Pillow", "NumPy"],
+    blurb:
+      "A lightweight desktop tool that compresses, resizes (by pixels or percentage with aspect-ratio lock), and converts images across PNG, JPG, JPEG, and WebP with adjustable quality and light/dark mode.",
+    stack: ["Python", "Tkinter", "Pillow"],
     featured: false,
     hue: 235,
   },

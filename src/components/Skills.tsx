@@ -6,7 +6,7 @@ const groups = [
   { name: "Web UI", color: "#d9e9fb", ink: "#315882", skills: ["React.js", "JSX", "Tailwind CSS"] },
   { name: "Backend", color: "#f7dfd0", ink: "#875238", skills: ["Flask", "Node.js", "Express.js", "JDBC"] },
   { name: "Data & Storage", color: "#e5def4", ink: "#5f4c87", skills: ["PostgreSQL", "Supabase", "MySQL", "Room"] },
-  { name: "Android", color: "#d9eee5", ink: "#386c56", skills: ["Kotlin", "Jetpack Compose", "ML Kit OCR"] },
+  { name: "Android", color: "#d9eee5", ink: "#386c56", skills: ["Kotlin", "ML Kit OCR"] },
   { name: "Tools", color: "#faedc4", ink: "#816526", skills: ["Git", "GitHub", "Pandas", "NumPy", "Pillow"] },
 ];
 
